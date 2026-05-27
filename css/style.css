@@ -291,3 +291,6 @@ figcaption {
 
     #container-escalacoes { grid-template-columns: 1fr; gap: 2rem; }
 }
+
+/* --- Atualização de Cache --- */
+/* Este comentário não altera o visual, serve apenas para forçar o Git a reconhecer uma mudança no commit para subir as imagens. */
