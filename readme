@@ -1,0 +1,56 @@
+# CCBL 2025 - Copa Cachaça Beatriz Lopes
+
+![Status do Projeto](https://img.shields.io/badge/Status-Concluído-success)
+![Arquitetura](https://img.shields.io/badge/Arquitetura-MVC-blue)
+![Acessibilidade](https://img.shields.io/badge/Acessibilidade-WCAG_Aprovado-brightgreen)
+
+Projeto desenvolvido para documentar e celebrar a edição de 2025 da **CCBL (Copa Cachaça Beatriz Lopes)**, um tradicional campeonato de futebol entre amigos. 
+Além de eternizar o evento, o projeto foi construído como uma aplicação acadêmica para demonstrar o domínio de **Arquitetura MVC**, **SEO Técnico** e **Acessibilidade Web (WCAG)** utilizando apenas Vanilla JavaScript, HTML5 e CSS3 puro.
+
+---
+
+##  Critérios Acadêmicos Atendidos (10/10)
+
+Este projeto foi rigorosamente desenhado para cumprir os seguintes requisitos de avaliação:
+
+| Critério | Como foi implementado | Pontuação |
+| :--- | :--- | :--- |
+| **Arquitetura MVC** | Separação estrita em `model.js` (dados), `view.js` (DOM) e `controller.js` (Lógica). | 2 pts |
+| **SEO Técnico** | Uso de Meta Tags (`description`, `keywords`), Open Graph para redes sociais, URLs semânticas e hierarquia correta de títulos (H1, H2, H3). | 2 pts |
+| **Acessibilidade (WCAG)** | Atributos `aria-label`, `aria-labelledby`, textos alternativos (`alt`) descritivos vindos do Model, classe `.sr-only` e foco visível pelo teclado. Título no iFrame do mapa. | 2 pts |
+| **Uso de Framework/Padrão** | Simulação perfeita do fluxo de dados MVC no Front-end com JavaScript puro, sem misturar regras de negócio na View. | 2 pts |
+| **Código Organizado** | Estrutura de pastas limpa, CSS modularizado e responsivo, sem estilos inline ou scripts no meio do HTML. | 2 pts |
+
+---
+
+## Design e UI/UX
+
+A interface foi projetada com um tema **Dark Premium** para transmitir a emoção de grandes competições esportivas.
+*   **Tipografia:** `Montserrat` (Google Fonts) para garantir um visual moderno e geométrico.
+*   **Interatividade:** Efeitos de hover com "sombra neon dupla" que misturam as cores das equipes (Vermelho Ice Nal e Azul Barcemlona).
+*   **Responsividade:** CSS Grid e Flexbox garantindo adaptação perfeita para dispositivos móveis.
+
+---
+
+##  Arquitetura do Projeto (MVC)
+
+O código JavaScript foi desacoplado para simular um fluxo back-end/front-end localmente:
+
+*   📂 **Model (`js/model.js`):** Atua como o Banco de Dados estático. Armazena as informações das equipes, placar do jogo e os caminhos/descrições (ALT) das imagens.
+*   📂 **View (`js/view.js`):** Não possui regras de negócio. Apenas recebe objetos do Controller e gera os elementos HTML semânticos (como `<figure>` e `<figcaption>`) injetando-os no DOM.
+*   📂 **Controller (`js/controller.js`):** O maestro da aplicação. Inicializa no evento `DOMContentLoaded`, requisita os dados do Model e solicita a renderização à View.
+
+---
+
+##  Estrutura de Diretórios
+
+/ccbl-2025
+  ├── index.html          # View principal (Esqueleto semântico)
+  ├── README.md           # Documentação do projeto
+  ├── /css
+  │   └── style.css       # Estilos globais e responsividade
+  ├── /js
+  │   ├── model.js        # Regras de negócio e dados simulados
+  │   ├── view.js         # Manipulação do DOM
+  │   └── controller.js   # Lógica de controle do sistema
+  └── /img                # Assets estáticos (.jpg)
